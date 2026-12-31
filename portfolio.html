@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harini M | Cybersecurity Portfolio</title>
+
+<style>
+:root {
+    --blue: #77bdf2;
+    --light-blue: #eaf6ff;
+    --dark: #18324b;
+    --text: #40566b;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #e5eef6;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #268bd2;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #268bd2;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+    background: #f4faff;
+    min-height: 520px;
+}
+
+.tag {
+    color: #268bd2;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 55px;
+    margin: 12px 0;
+    color: #18324b;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 12px 0 25px;
+}
+
+p {
+    color: var(--text);
+}
+
+.hero p {
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    background: #318ed0;
+    color: white;
+    padding: 12px 23px;
+    margin-top: 22px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #176ba9;
+}
+
+.terminal {
+    background: white;
+    border: 1px solid #d8eafa;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 30px #dcebf6;
+    font-family: monospace;
+}
+
+.terminal p {
+    margin: 12px 0;
+    color: #36536b;
+}
+
+.terminal span {
+    color: #278bd0;
+}
+
+.ticker {
+    background: #e5f3ff;
+    color: #267cb7;
+    text-align: center;
+    padding: 18px;
+    font-weight: bold;
+    word-spacing: 8px;
+}
+
+.heading {
+    color: #268bd2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-grid, .skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0edf7;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 18px #eaf1f7;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #267db8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.small-tag {
+    display: inline-block;
+    background: #eaf6ff;
+    color: #287db6;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 12px 5px 0 0;
+    font-size: 12px;
+}
+
+.about {
+    background: #f7fbff;
+}
+
+.education {
+    border-left: 4px solid #62afe9;
+    padding: 10px 25px;
+    margin-top: 20px;
+}
+
+.contact {
+    background: #f0f8ff;
+    text-align: center;
+}
+
+.contact a {
+    color: #247ebc;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: white;
+    color: #688096;
+    font-size: 13px;
+}
+
+@media(max-width: 750px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Harini.dev</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <div class="tag">CYBERSECURITY STUDENT · KPRIET</div>
+        <h1>Harini M.</h1>
+        <h3>First-year B.E. CSE – Cybersecurity</h3>
+
+        <p>
+            I am a cybersecurity student at KPR Institute
+            of Engineering and Technology (2026–2030).
+            I am exploring programming, cybersecurity
+            and technology through presentations,
+            learning activities and beginner-level prototypes.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work →</a>
+        <a href="https://github.com/harini2009-08"
+           class="btn">GitHub ↗</a>
+    </div>
+
+    <div class="terminal">
+        <p><span>● ● ●</span> ~/harini/profile</p>
+        <p>$ whoami</p>
+        <p>cybersecurity undergrad</p>
+        <p>$ cat focus.txt</p>
+        <p>cybersecurity · programming · innovation</p>
+        <p>$ ls stack/</p>
+        <p>C HTML CSS Arduino GitHub</p>
+        <p>$ education</p>
+        <p>B.E. CSE - Cybersecurity</p>
+        <p>$ ./status</p>
+        <p><span>learning and building...</span></p>
+    </div>
+</section>
+
+<div class="ticker">
+    Cybersecurity ✦ C Programming ✦ Smart Agriculture
+    ✦ Arduino ✦ Technology ✦ KPRIET '30
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="heading">01 / ABOUT ME</div>
+    <h2>A little about me.</h2>
+
+    <p>
+        I am Harini M, a first-year B.E. CSE Cybersecurity
+        student at KPR Institute of Engineering and Technology,
+        Coimbatore. I am interested in understanding how
+        technology works and how it can be used to solve
+        real-world problems.
+    </p>
+
+    <p style="margin-top:15px;">
+        I am currently learning C programming, web development
+        and cybersecurity fundamentals. I enjoy participating
+        in hackathons, workshops and technical activities
+        that help me develop my knowledge and practical skills.
+    </p>
+
+    <p style="margin-top:15px;">
+        My long-term goal is to grow into a skilled
+        cybersecurity professional.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="heading">02 / FEATURED WORK</div>
+    <h2>Projects & Concepts</h2>
+
+    <div class="project-grid">
+
+        <div class="card">
+            <div class="heading">01 · SMART AGRICULTURE</div>
+            <h3>Smart Agriculture System</h3>
+            <p>
+                A technology-based project concept focused
+                on monitoring and automatically managing
+                soil, water and land conditions to support
+                smarter agricultural practices.
+            </p>
+            <span class="small-tag">Agriculture</span>
+            <span class="small-tag">IoT Concept</span>
+            <span class="small-tag">Presentation</span>
+        </div>
+
+        <div class="card">
+            <div class="heading">02 · EMBEDDED SYSTEMS</div>
+            <h3>PIR Motion Detection with LCD</h3>
+            <p>
+                A beginner-level Arduino coding prototype
+                using a PIR motion sensor and an LCD display
+                to indicate motion detection status.
+            </p>
+            <span class="small-tag">Arduino</span>
+            <span class="small-tag">PIR Sensor</span>
+            <span class="small-tag">LCD</span>
+            <span class="small-tag">C++</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="about" id="credentials">
+    <div class="heading">03 / CREDENTIALS & PARTICIPATION</div>
+    <h2>Activities & Hackathons</h2>
+
+    <div class="project-grid">
+
+        <div class="card">
+            <h3>24-Hour Fusion Hackathon</h3>
+            <p>
+                KPR Institute of Engineering and Technology.
+                Participated in a 24-hour hackathon and gained
+                exposure to collaborative problem-solving
+                and technical innovation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Technical Activities</h3>
+            <p>
+                Participating in technical workshops,
+                learning activities and presentations
+                to improve my knowledge and skills.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <div class="heading">04 / EDUCATION</div>
+    <h2>Academic Background</h2>
+
+    <div class="education">
+        <p>2026 — 2030</p>
+        <h3>B.E. Computer Science and Engineering</h3>
+        <h4>Specialization: Cybersecurity</h4>
+        <p>KPR Institute of Engineering and Technology</p>
+        <p>Coimbatore, Tamil Nadu</p>
+        <p>First Year</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="about" id="skills">
+    <div class="heading">05 / TECHNICAL TOOLKIT</div>
+    <h2>Skills & Interests</h2>
+
+    <div class="skill-grid">
+
+        <div class="card">
+            <h3>Programming & Web</h3>
+            <p>C Programming · HTML · CSS</p>
+        </div>
+
+        <div class="card">
+            <h3>Hardware & Embedded</h3>
+            <p>Arduino Basics · PIR Sensor · LCD</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Workflow</h3>
+            <p>GitHub · VS Code</p>
+        </div>
+
+        <div class="card">
+            <h3>Focus Areas</h3>
+            <p>Cybersecurity · Ethical Hacking · IoT · Technology Innovation</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="heading">06 / CONTACT</div>
+    <h2>Let's Connect.</h2>
+
+    <p>
+        Interested in learning, collaboration
+        and new technical opportunities.
+    </p>
+
+    <p style="margin-top:20px;">
+        Email:
+        <a href="mailto:harini2009.26@gmail.com">
+            harini2009.26@gmail.com
+        </a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/harini2009-08">
+            harini2009-08
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/harini-m082609">
+            Harini M
+        </a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Harini M · Hand-built with HTML & CSS
+</footer>
+
+</body>
+</html>
